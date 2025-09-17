@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>302970525016-qe1h2ogsfp7489an7bp7238vqbcntk1j.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.302970525016-qe1h2ogsfp7489an7bp7238vqbcntk1j</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>302970525016-7c4k61o432t896kantmee1kr45vju2vh.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyDSI0x_bH-cCh7lP2Z6gch1Jb_-g28gEcs</string>
+	<key>GCM_SENDER_ID</key>
+	<string>302970525016</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.hbox.mielo</string>
+	<key>PROJECT_ID</key>
+	<string>mielo-a73aa</string>
+	<key>STORAGE_BUCKET</key>
+	<string>mielo-a73aa.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:302970525016:ios:0d72f6c9c6fe937619c12d</string>
+</dict>
+</plist>
