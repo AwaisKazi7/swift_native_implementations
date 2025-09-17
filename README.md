@@ -1,1 +1,3 @@
 # swift_native_implementations
+
+This repo is an example of how we integrate **Swift code with Flutter** to enable features that Flutter alone cannot handle. Specifically, it shows how to implement **Live Activities**, display notifications on the Dynamic Island (iOS 18+)**, and create **iOS Widgets** to show app content on the iPhone Home Screen and Lock Screen. The connection between Flutter and Swift is made using **Method Channels**, where Flutter sends requests and Swift handles the native implementation. All the Swift code lives inside the `ios` folder (`iOS > AppDelegate > Swift code`) and is fully responsible for delivering these iOS-specific features that Flutter restricts.
